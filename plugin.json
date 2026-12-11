@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "seorec",
+  "version": "1.0.0",
+  "description": "One MCP for Search Console, Analytics, Ads, Cloudflare, Bing Webmaster, Clarity, and more. Ask what changed, why, and what to fix.",
+  "author": {
+    "name": "SEORec",
+    "url": "https://seorec.com"
+  },
+  "homepage": "https://seorec.com/mcp",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "search-console",
+    "analytics",
+    "ads",
+    "mcp"
+  ]
+}

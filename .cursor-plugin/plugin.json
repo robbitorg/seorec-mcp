@@ -1,0 +1,21 @@
+{
+  "name": "seorec",
+  "displayName": "SEORec",
+  "version": "1.0.0",
+  "description": "One MCP for Search Console, Analytics, Ads, Cloudflare, Bing Webmaster, Clarity, and more. Ask what changed, why, and what to fix.",
+  "author": {
+    "name": "SEORec",
+    "url": "https://seorec.com"
+  },
+  "homepage": "https://seorec.com/mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "seo",
+    "search-console",
+    "analytics",
+    "ads",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
