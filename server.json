@@ -5,6 +5,10 @@
   "description": "One MCP for Search Console, Analytics, Ads, Cloudflare, Bing, and Clarity.",
   "version": "1.0.0",
   "websiteUrl": "https://seorec.com/mcp",
+  "repository": {
+    "url": "https://github.com/robbitorg/seorec-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://seorec.com/favicon.png",

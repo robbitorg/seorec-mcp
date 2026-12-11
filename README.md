@@ -113,6 +113,21 @@ Add this to `~/.gemini/config/mcp_config.json`, or open MCP Servers → Manage M
 }
 ```
 
+### Cline
+
+Add this to `cline_mcp_settings.json`. In the Cline panel, open MCP Servers → Configure → Configure MCP Servers. Use `streamableHttp` so Cline speaks the HTTP transport. Sign in when Cline asks, and pick the project.
+
+```json
+{
+  "mcpServers": {
+    "seorec": {
+      "type": "streamableHttp",
+      "url": "https://mcp.seorec.com/mcp"
+    }
+  }
+}
+```
+
 ### OpenCode
 
 Add this to `opencode.json` in the project, or to the global config for every project. Sign in when OpenCode asks, and pick the project.
